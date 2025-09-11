@@ -69,7 +69,7 @@ export const SignInCard = ({ setSate }: SignInCardProps) => {
                     </Button>
                 </div>
                 <p className="text-xs text-muted-foreground">
-                    Don't have an account? <span onClick={()=>setSate('signUp')} className="text-sky-700 hover:underline cursor-pointer">Sign Up</span>
+                    Don&apos;t have an account? <span onClick={()=>setSate('signUp')} className="text-sky-700 hover:underline cursor-pointer">Sign Up</span>
                 </p>
             </CardContent>
         </Card>
