@@ -8,7 +8,7 @@ import { FaGithub } from "react-icons/fa"
 import { FcGoogle } from "react-icons/fc"
 import { SignInCardProps } from "../type"
 
-export const SignInCard = ({ setSate }: SignInCardProps) => {
+export const SignInCard = ({ setState }: SignInCardProps) => {
     return (
         <Card className="w-full h-full p-8">
             <CardHeader className="px-0 pt-0">
@@ -69,7 +69,7 @@ export const SignInCard = ({ setSate }: SignInCardProps) => {
                     </Button>
                 </div>
                 <p className="text-xs text-muted-foreground">
-                    Don&apos;t have an account? <span onClick={()=>setSate('signUp')} className="text-sky-700 hover:underline cursor-pointer">Sign Up</span>
+                    Don&apos;t have an account? <span onClick={() => setState('signUp')} className="text-sky-700 hover:underline cursor-pointer">Sign Up</span>
                 </p>
             </CardContent>
         </Card>
